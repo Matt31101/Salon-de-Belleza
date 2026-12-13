@@ -13,7 +13,7 @@ export interface SocialLink {
 export const SITE = {
   name: "Maira Estilista",
   subtitle: "Estética Integral Unisex",
-  domain: "https://www.mairaestilista.com",
+  domain: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.mairaestilista.com",
   neighborhood: "Buceo, Montevideo",
   address: "Andrés Aguiar 1722 bis, entre Ramón Anador y Pte. Oribe",
   city: "Buceo, Montevideo, Uruguay",
