@@ -292,7 +292,7 @@ export function BookingSection() {
                       >
                         ←
                       </button>
-                      <span className="min-w-[140px] text-center font-display text-base font-medium capitalize text-ink">
+                      <span className="min-w-[140px] text-center font-display text-base font-medium text-ink first-letter:uppercase">
                         {monthLabel}
                       </span>
                       <button
@@ -411,7 +411,7 @@ export function BookingSection() {
                 <form onSubmit={handleConfirmBooking} className="space-y-5">
                   <div className="border-b border-line pb-4">
                     <p className="text-xs font-medium text-terracotta">3. Horarios disponibles</p>
-                    <h3 className="mt-1 font-display text-xl font-medium capitalize text-ink">
+                    <h3 className="mt-1 font-display text-xl font-medium text-ink first-letter:uppercase">
                       {formatLongDateEs(selectedDate)}
                     </h3>
                     <p className="mt-1 text-xs text-muted">

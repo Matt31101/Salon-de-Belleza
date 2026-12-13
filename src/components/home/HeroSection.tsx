@@ -12,7 +12,11 @@ export function HeroSection() {
             {SITE.subtitle} · {SITE.neighborhood}
           </p>
 
-          <h1 className="font-display text-[clamp(2.35rem,6.4vw,4.35rem)] font-normal leading-[1.05] tracking-[-0.02em] text-ink">
+          <h1 className="sr-only">Vení a crear tu estilo con nosotros</h1>
+          <div
+            aria-hidden="true"
+            className="font-display text-[clamp(2.35rem,6.4vw,4.35rem)] font-normal leading-[1.05] tracking-[-0.02em] text-ink"
+          >
             <BlurText
               text="Vení a crear tu estilo con nosotros"
               trigger="load"
@@ -24,7 +28,7 @@ export function HeroSection() {
               distance={24}
               className="font-display"
             />
-          </h1>
+          </div>
 
           <p className="max-w-lg text-lg leading-relaxed text-muted sm:text-xl">
             Belleza integral en Buceo, Montevideo. Peluquería, tratamientos capilares, uñas, podología y estética en un solo lugar, con atención personalizada.
