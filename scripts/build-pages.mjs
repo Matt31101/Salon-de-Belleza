@@ -8,6 +8,7 @@ import { join } from "node:path";
 const env = {
   ...process.env,
   GITHUB_PAGES: "1",
+  NEXT_PUBLIC_BASE_PATH: "/Salon-de-Belleza",
   NEXT_PUBLIC_SITE_URL: "https://matt31101.github.io/Salon-de-Belleza",
   NEXT_TELEMETRY_DISABLED: "1",
 };

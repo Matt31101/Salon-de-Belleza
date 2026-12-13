@@ -7,9 +7,9 @@ const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
   ...(isGithubPages ? { basePath: pagesBasePath } : {}),
-  images: {
-    unoptimized: true,
-  },
+  images: isGithubPages
+    ? { loader: "custom", loaderFile: "./src/lib/image-loader.ts" }
+    : { unoptimized: true },
   turbopack: {
     root: process.cwd(),
     rules: {
