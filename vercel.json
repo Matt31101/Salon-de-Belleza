@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/servicios", "destination": "/nuestros-servicios/", "permanent": true },
+    { "source": "/servicios.html", "destination": "/nuestros-servicios/", "permanent": true },
+    { "source": "/nuestros-servicios.html", "destination": "/nuestros-servicios/", "permanent": true },
+    { "source": "/precios", "destination": "/lista-de-precios/", "permanent": true },
+    { "source": "/precios.html", "destination": "/lista-de-precios/", "permanent": true },
+    { "source": "/lista-de-precios.html", "destination": "/lista-de-precios/", "permanent": true },
+    { "source": "/contacto", "destination": "/#contacto", "permanent": true },
+    { "source": "/contacto.html", "destination": "/#contacto", "permanent": true },
+    { "source": "/agenda", "destination": "/#agenda", "permanent": true }
+  ]
+}
