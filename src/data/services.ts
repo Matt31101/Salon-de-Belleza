@@ -6,6 +6,8 @@ export interface HomeServiceCard {
   highlights: string[];
   startingPrice: string;
   photoLabel: string;
+  imageSrc: string;
+  imageAlt: string;
   categorySlug: string;
 }
 
@@ -26,7 +28,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Cortes para dama, hombre y niños, coloración en raíces, balayage, claritos, mechas, brushing y peinados.",
     highlights: ["Corte dama $750 · hombre $390", "Color en raíces desde $990", "Balayage desde $2.900"],
     startingPrice: "Desde $250",
-    photoLabel: "Foto del salón: peluquería, corte y color",
+    photoLabel: "Peluquería, corte, brushing y color",
+    imageSrc: "/images/service-peluqueria.jpg",
+    imageAlt: "Estilista realizando brushing con cepillo y secador en cabello largo rubio",
     categorySlug: "peluqueria",
   },
   {
@@ -37,7 +41,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Recuperación, brillo y control del frizz con brushing progresivo, botox capilar, hidrocauterización, máscaras y ampollas.",
     highlights: ["Botox capilar $1.300", "Brushing progresivo desde $1.200", "Hidrocauterización $3.050"],
     startingPrice: "Desde $480",
-    photoLabel: "Foto del salón: tratamiento capilar",
+    photoLabel: "Tratamientos capilares nutritivos",
+    imageSrc: "/images/service-capilares.jpg",
+    imageAlt: "Estilista peinando y tratando cabello lacio brillante en el salón",
     categorySlug: "capilares",
   },
   {
@@ -48,7 +54,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Manicura tradicional, esmaltado semipermanente en manos y pies, estética de pie y podología con profesional avalado por el M.S.P.",
     highlights: ["Manicura $450 · semipermanente $780", "Podología (M.S.P.) $810", "Combo podología y manos lun–jue $1.050"],
     startingPrice: "Desde $380",
-    photoLabel: "Foto del salón: manicura y podología",
+    photoLabel: "Manicura, semipermanente y podología",
+    imageSrc: "/images/service-unas.jpg",
+    imageAlt: "Detalle de manos con manicura prolija y esmaltado en tono natural",
     categorySlug: "unas-podologia",
   },
   {
@@ -59,7 +67,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Diseño y definición de mirada con cejas en henna y pestañas en ramilletes, individuales o en combo.",
     highlights: ["Cejas en henna $990", "Pestañas en ramilletes $990", "Combo cejas y pestañas $1.750"],
     startingPrice: "Desde $990",
-    photoLabel: "Foto del salón: diseño de cejas y pestañas",
+    photoLabel: "Diseño de cejas y pestañas",
+    imageSrc: "/images/service-cejas.jpg",
+    imageAlt: "Esteticista peinando y perfilando cejas con cepillo y pinza",
     categorySlug: "cejas-pestanas",
   },
   {
@@ -70,7 +80,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Limpieza facial y profunda con punta de diamante, electrodos, crioterapia, yesoterapia y masaje en silla de 20 minutos.",
     highlights: ["Limpieza de cutis $850 · punta de diamante $1.020", "Electrodos, crioterapia y yesoterapia", "Masaje en silla (20 min) $630"],
     startingPrice: "Desde $480",
-    photoLabel: "Foto del salón: cabina facial y corporal",
+    photoLabel: "Cabina facial y tratamientos corporales",
+    imageSrc: "/images/service-faciales.jpg",
+    imageAlt: "Sesión de tratamiento corporal y masaje en cabina estética",
     categorySlug: "faciales-corporales",
   },
   {
@@ -81,7 +93,9 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
       "Depilación descartable en zonas faciales y corporales con sistema español y roll-on, cuidando la piel en cada sesión.",
     highlights: ["Cejas, mentón o bozo $230", "Axilas $430 · media pierna $480 · piernas $590", "Bikini $520 · cavado $490 / profundo $650"],
     startingPrice: "Desde $230",
-    photoLabel: "Foto del salón: gabinete de depilación",
+    photoLabel: "Depilación descartable",
+    imageSrc: "/images/service-depilacion.jpg",
+    imageAlt: "Depilación estética descartable en pierna sobre sillón claro",
     categorySlug: "depilacion",
   },
 ];

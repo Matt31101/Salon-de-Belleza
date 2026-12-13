@@ -1,7 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import ScrollStack, { ScrollStackItem } from "@/components/react-bits/ScrollStack/ScrollStack";
 import { HOME_SERVICE_STACK } from "@/data/services";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
 
 export function ServicesStackSection() {
   return (
@@ -80,11 +80,15 @@ export function ServicesStackSection() {
                 </div>
 
                 <div className="md:col-span-5">
-                  <MediaPlaceholder
-                    label={card.photoLabel}
-                    hint="Cargar foto real de este servicio"
-                    className="min-h-[180px] sm:min-h-[220px]"
-                  />
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-line bg-sand/50 sm:aspect-[4/4]">
+                    <Image
+                      src={card.imageSrc}
+                      alt={card.imageAlt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 40vw"
+                      className="object-cover"
+                    />
+                  </div>
                 </div>
               </div>
             </ScrollStackItem>

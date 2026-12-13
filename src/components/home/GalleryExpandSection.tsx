@@ -1,7 +1,7 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { GALLERY_CARDS } from "@/data/gallery";
 
 export function GalleryExpandSection() {
@@ -13,14 +13,14 @@ export function GalleryExpandSection() {
         <div className="max-w-xl space-y-3">
           <p className="text-sm font-medium text-terracotta">Galería</p>
           <h2 className="font-display text-[clamp(1.85rem,4vw,2.75rem)] font-normal leading-[1.1] tracking-tight text-ink">
-            Trabajos reales y nuestro espacio en Buceo
+            Cada detalle pensado para tu bienestar
           </h2>
           <p className="text-base leading-relaxed text-muted">
-            Tocá cualquier tarjeta para ampliarla. Todavía no cargamos fotos externas ni inventadas: estos espacios quedan listos para tus fotos reales.
+            Tocá cualquier tarjeta para ampliarla y ver el servicio en detalle.
           </p>
         </div>
 
-        <div className="mt-10 flex flex-col gap-3 md:h-[430px] md:flex-row">
+        <div className="mt-10 flex flex-col gap-3 md:h-[440px] md:flex-row">
           {GALLERY_CARDS.map((card) => {
             const isExpanded = expandedId === card.id;
             return (
@@ -29,10 +29,10 @@ export function GalleryExpandSection() {
                 type="button"
                 aria-expanded={isExpanded}
                 onClick={() => setExpandedId(card.id)}
-                className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line bg-sand/50 p-5 text-left transition-all duration-500 ease-out focus-visible:ring-2 focus-visible:ring-terracotta ${
+                className={`group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-line bg-sand/45 p-4 text-left transition-all duration-500 ease-out focus-visible:ring-2 focus-visible:ring-terracotta sm:p-5 ${
                   isExpanded
-                    ? "min-h-[300px] md:flex-[2.4]"
-                    : "min-h-[120px] hover:bg-sand/80 md:flex-1"
+                    ? "min-h-[340px] md:flex-[2.4]"
+                    : "min-h-[170px] hover:bg-sand/75 md:flex-1"
                 }`}
               >
                 <div className="flex items-center justify-between gap-3">
@@ -44,13 +44,17 @@ export function GalleryExpandSection() {
                   </span>
                 </div>
 
-                <div className="my-4 w-full flex-1">
-                  <MediaPlaceholder
-                    label={card.title}
-                    hint={card.placeholderNote}
-                    className={`h-full w-full transition-all duration-300 ${
-                      isExpanded ? "min-h-[170px] md:min-h-[210px]" : "min-h-[72px] opacity-80"
-                    }`}
+                <div
+                  className={`relative my-3 w-full flex-1 overflow-hidden rounded-2xl bg-sand transition-all duration-300 ${
+                    isExpanded ? "min-h-[200px] md:min-h-[240px]" : "min-h-[96px]"
+                  }`}
+                >
+                  <Image
+                    src={card.imageSrc}
+                    alt={card.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 45vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                 </div>
 

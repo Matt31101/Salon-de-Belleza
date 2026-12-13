@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import FadeContent from "@/components/react-bits/FadeContent/FadeContent";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { DETAILED_SERVICES, HOME_SERVICE_STACK } from "@/data/services";
 import { buildWhatsAppUrl } from "@/data/site";
 
@@ -56,11 +56,15 @@ export function ServicesCatalog() {
                       {category.title}
                     </h2>
                     <p className="text-sm leading-relaxed text-muted">{category.summary}</p>
-                    <MediaPlaceholder
-                      label={category.photoLabel}
-                      hint="Espacio reservado para foto real del salón"
-                      className="min-h-[180px]"
-                    />
+                    <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-line bg-sand/50">
+                      <Image
+                        src={category.imageSrc}
+                        alt={category.imageAlt}
+                        fill
+                        sizes="(max-width: 1024px) 100vw, 33vw"
+                        className="object-cover"
+                      />
+                    </div>
                     <div className="flex flex-wrap gap-3 pt-1">
                       <Link
                         href="/#agenda"

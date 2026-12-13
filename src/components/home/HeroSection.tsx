@@ -1,6 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
 import BlurText from "@/components/react-bits/BlurText/BlurText";
-import { MediaPlaceholder } from "@/components/ui/MediaPlaceholder";
 import { SITE } from "@/data/site";
 
 export function HeroSection() {
@@ -64,11 +64,16 @@ export function HeroSection() {
 
         <div className="lg:col-span-5">
           <div className="rounded-3xl border border-line bg-sand/40 p-3">
-            <MediaPlaceholder
-              label="Foto principal del salón Maira Estilista"
-              hint="Reemplazar con foto real vertical del espacio o un trabajo editorial en Buceo"
-              className="min-h-[300px] sm:min-h-[420px] lg:min-h-[480px]"
-            />
+            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-sand sm:aspect-[4/4] lg:aspect-[4/5]">
+              <Image
+                src="/images/hero-salon.jpg"
+                alt="Clienta frente al espejo en un salón de belleza cálido con herramientas de peluquería"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 42vw"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </div>
