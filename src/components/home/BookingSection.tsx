@@ -2,6 +2,7 @@
 
 import { useMemo, useState, useSyncExternalStore } from "react";
 import FadeContent from "@/components/react-bits/FadeContent/FadeContent";
+import { SectionHeading } from "@/components/ui/SectionHeading";
 import { BOOKABLE_SERVICES } from "@/data/agenda";
 import { BOOKING_STEPS, buildWhatsAppUrl, SITE } from "@/data/site";
 import {
@@ -227,18 +228,14 @@ export function BookingSection() {
   };
 
   return (
-    <section id="agenda" className="border-t border-line bg-sand/40 py-16 sm:py-24">
+    <section id="agenda" className="border-t border-line py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-5">
         <FadeContent duration={0.65} threshold={0.12} once>
-          <div className="max-w-2xl space-y-3">
-            <p className="text-sm font-medium text-terracotta">Cómo agendar</p>
-            <h2 className="font-display text-[clamp(1.85rem,4vw,2.75rem)] font-normal leading-[1.1] tracking-tight text-ink">
-              Trabajamos con agenda previa
-            </h2>
-            <p className="text-base leading-relaxed text-muted">
-              Elegí día y horario disponible en el calendario. Cuando un turno se reserva o un día se completa, queda marcado sin disponibilidad.
-            </p>
-          </div>
+          <SectionHeading
+            eyebrow="Cómo agendar"
+            title="Trabajamos con agenda previa"
+            description="Elegí día y horario disponible en el calendario. Cuando un turno se reserva o un día se completa, queda marcado sin disponibilidad."
+          />
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {BOOKING_STEPS.map((item) => (
@@ -314,7 +311,7 @@ export function BookingSection() {
                     ))}
                   </div>
 
-                  <div className="mt-1 grid grid-cols-7 gap-1.5" role="grid" aria-label="Calendario de turnos">
+                  <div className="mt-1 grid grid-cols-7 gap-1.5" role="group" aria-label="Calendario de turnos">
                     {monthGrid.map((dateKey, idx) => {
                       if (!dateKey) {
                         return <div key={`empty-${idx}`} aria-hidden="true" className="h-14 sm:h-16" />;
@@ -339,15 +336,6 @@ export function BookingSection() {
                           disabled={isClosedOrPast}
                           onClick={() => handleSelectDate(dateKey)}
                           aria-pressed={isSelected}
-                          aria-label={`${formatLongDateEs(dateKey)}: ${
-                            status === "closed"
-                              ? "Cerrado"
-                              : status === "past"
-                                ? "Fecha pasada"
-                                : status === "full"
-                                  ? "Sin turnos disponibles"
-                                  : `${freeCount} turnos disponibles`
-                          }`}
                           className={`flex min-h-[56px] flex-col items-center justify-center rounded-2xl border px-1 py-1.5 transition-colors sm:min-h-[62px] ${
                             isSelected
                               ? isFull
@@ -373,7 +361,7 @@ export function BookingSection() {
                                 isSelected
                                   ? isFull
                                     ? "font-medium text-terracotta"
-                                    : "text-white/90"
+                                    : "text-white"
                                   : isFull
                                     ? "font-medium text-terracotta"
                                     : status === "low"
@@ -384,6 +372,16 @@ export function BookingSection() {
                               {statusLabel}
                             </span>
                           )}
+                          <span className="sr-only">
+                            {formatLongDateEs(dateKey)}:{" "}
+                            {status === "closed"
+                              ? "Cerrado"
+                              : status === "past"
+                                ? "Fecha pasada"
+                                : status === "full"
+                                  ? "Sin turnos disponibles"
+                                  : `${freeCount} turnos disponibles`}
+                          </span>
                         </button>
                       );
                     })}

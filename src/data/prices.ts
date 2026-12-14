@@ -63,7 +63,7 @@ export const PRICE_CATEGORIES = [
 export const PRICE_ITEMS: PriceItem[] = [
   // Corte
   { id: "corte-dama", category: "Corte", name: "Corte dama", price: 750, priceLabel: "$750" },
-  { id: "corte-cerquillo", category: "Corte", name: "Cerquillo", price: 250, priceLabel: "$250" },
+  { id: "corte-cerquillo", category: "Corte", name: "Corte de cerquillo", price: 250, priceLabel: "$250" },
   { id: "corte-hombre", category: "Corte", name: "Corte hombre", price: 390, priceLabel: "$390" },
   { id: "corte-hombre-barba", category: "Corte", name: "Corte hombre y barba", price: 550, priceLabel: "$550" },
 
@@ -112,6 +112,14 @@ export const PRICE_ITEMS: PriceItem[] = [
   { id: "claritos", category: "Color y mechas", name: "Claritos", price: 2500, priceLabel: "Desde $2.500" },
   { id: "localizados", category: "Color y mechas", name: "Localizados", price: 380, priceLabel: "$380 c/u" },
   { id: "aplicacion-tinta", category: "Color y mechas", name: "Aplicación de tinta", price: 730, priceLabel: "$730" },
+  {
+    id: "mechas-papel",
+    category: "Color y mechas",
+    name: "Mechas por papel",
+    price: null,
+    priceLabel: "A consultar",
+    note: "Incluye matiz",
+  },
 
   // Brushing
   { id: "brushing-corto", category: "Brushing", name: "Brushing corto", price: 450, priceLabel: "$450" },
@@ -120,7 +128,7 @@ export const PRICE_ITEMS: PriceItem[] = [
   { id: "brushing-extra-largo", category: "Brushing", name: "Brushing extra largo", price: 560, priceLabel: "$560" },
 
   // Manicura
-  { id: "manicura-manos", category: "Manicura", name: "Manos", price: 450, priceLabel: "$450" },
+  { id: "manicura-manos", category: "Manicura", name: "Manicura", price: 450, priceLabel: "$450" },
   { id: "manicura-cambio-esmalte", category: "Manicura", name: "Cambio de esmalte", price: 380, priceLabel: "$380" },
   { id: "manicura-semipermanente", category: "Manicura", name: "Semipermanente", price: 780, priceLabel: "$780" },
   {
@@ -135,10 +143,9 @@ export const PRICE_ITEMS: PriceItem[] = [
   {
     id: "semi-manos",
     category: "Esmaltado semipermanente",
-    name: "Esmaltado semipermanente manos",
+    name: "Solo esmaltado semipermanente manos",
     price: 450,
     priceLabel: "$450",
-    note: "A confirmar en salón",
   },
   { id: "semi-pies", category: "Esmaltado semipermanente", name: "Esmaltado semipermanente pies", price: 810, priceLabel: "$810" },
   { id: "semi-manos-pies", category: "Esmaltado semipermanente", name: "Esmaltado semipermanente manos y pies", price: 1250, priceLabel: "$1.250" },
@@ -220,7 +227,6 @@ export const PRICE_ITEMS: PriceItem[] = [
   { id: "otros-trenzas", category: "Otros", name: "Trenzas", price: 1200, priceLabel: "Desde $1.200" },
   { id: "otros-peinados", category: "Otros", name: "Peinados", price: 1200, priceLabel: "Desde $1.200" },
   { id: "otros-maquillaje", category: "Otros", name: "Maquillaje", price: 1200, priceLabel: "Desde $1.200" },
-  { id: "otros-productos", category: "Otros", name: "Productos", price: 140, priceLabel: "$140" },
   { id: "otros-lavado-comun", category: "Otros", name: "Lavado común", price: 350, priceLabel: "$350" },
   { id: "otros-lavado-especial", category: "Otros", name: "Lavado especial", price: 400, priceLabel: "$400" },
 ];

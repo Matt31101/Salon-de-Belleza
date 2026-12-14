@@ -25,7 +25,7 @@ export const HOME_SERVICE_STACK: HomeServiceCard[] = [
     index: "01",
     title: "Peluquería y color",
     summary:
-      "Cortes para dama, hombre y niños, coloración en raíces, balayage, claritos, mechas, brushing y peinados.",
+      "Cortes para dama, hombre y niños, coloración en raíces, balayage, claritos, mechas, brushing, peinados, trenzas y maquillaje.",
     highlights: ["Corte dama $750 · hombre $390", "Color en raíces desde $990", "Balayage desde $2.900"],
     startingPrice: "Desde $250",
     photoLabel: "Peluquería, corte, brushing y color",
@@ -106,28 +106,49 @@ export const DETAILED_SERVICES: ServiceDetailItem[] = [
     name: "Corte (dama, hombre y niños)",
     category: "Peluquería y color",
     description:
-      "Cortes personalizados para dama, hombre, barba y niños, pensados según tu tipo de pelo, textura y caída natural para que sean fáciles de mantener todos los días.",
+      "Cortes personalizados para dama, hombre y niños, además de corte hombre con barba. Trabajamos según tu tipo de pelo, textura y caída natural para que el peinado sea fácil de mantener todos los días.",
+  },
+  {
+    id: "corte-cerquillo",
+    name: "Corte de cerquillo",
+    category: "Peluquería y color",
+    description:
+      "Mantenimiento del flequillo o cerquillo para conservar la forma del corte entre visitas, con un acabado prolijo y adaptado a tu estilo.",
   },
   {
     id: "coloracion",
     name: "Coloración",
     category: "Peluquería y color",
     description:
-      "Cobertura prolija de raíces por centímetro, aplicación de tinta y asesoramiento en color completo, cambios de tono y correcciones a medida en el salón.",
+      "Color en raíces según los centímetros de crecimiento, aplicación de tinta, color completo, cambios de tono y correcciones a medida. Incluye asesoramiento y matiz en los servicios de aclarado.",
   },
   {
     id: "balayage-claritos-mechas",
     name: "Balayage, claritos y mechas",
     category: "Peluquería y color",
     description:
-      "Iluminaciones suaves, balayage degradado, claritos y mechas localizadas para sumar luz y movimiento respetando la salud de la fibra capilar.",
+      "Iluminaciones suaves, balayage degradado, claritos, mechas por papel y reflejos localizados para sumar luz y movimiento. Incluyen matiz para neutralizar tonos y sellar el reflejo final.",
   },
   {
-    id: "peinados-maquillaje",
-    name: "Peinados y maquillaje",
+    id: "peinados-trenzas",
+    name: "Peinados y trenzas",
     category: "Peluquería y color",
     description:
-      "Peinados, trenzas, brushing por largo y maquillaje social para eventos, fiestas o salidas, adaptados a tu estilo y duración deseada.",
+      "Peinados recogidos, semirecogidos, ondas, rizos, alisados de larga duración, trenzas y brushing por largo para eventos, fiestas, novias o salidas.",
+  },
+  {
+    id: "maquillaje",
+    name: "Maquillaje social y de novia",
+    category: "Peluquería y color",
+    description:
+      "Maquillaje natural para el día, glam para la noche o de alta definición para novias y quinceañeras, adaptado a tus rasgos, al evento y a la duración que necesites.",
+  },
+  {
+    id: "eventos",
+    name: "Combos para novias, madrinas y eventos",
+    category: "Peluquería y color",
+    description:
+      "Coordinamos peinado, maquillaje, color, manos y pestañas para novias, madrinas, quinceañeras y egresadas, con una agenda pensada para que llegues tranquila y salgas impecable.",
   },
   {
     id: "brushing-progresivo",
@@ -137,25 +158,39 @@ export const DETAILED_SERVICES: ServiceDetailItem[] = [
       "Alisado progresivo que reduce el volumen y controla el frizz, dejando el pelo más dócil, suave y fácil de peinar desde la primera aplicación.",
   },
   {
-    id: "botox-hidrocauterizacion",
-    name: "Botox capilar e hidrocauterización",
+    id: "botox-capilar",
+    name: "Botox capilar",
     category: "Tratamientos capilares",
     description:
-      "Tratamientos intensivos para devolver elasticidad, sellar cutículas y recuperar cabellos sensibilizados por tintas, calor o sol.",
+      "Tratamiento intensivo con vitaminas, aminoácidos y proteínas para devolver elasticidad, brillo y suavidad a cabellos secos, dañados o con puntas abiertas.",
   },
   {
-    id: "mascaras-ampollas",
-    name: "Máscaras y ampollas",
+    id: "hidrocauterizacion",
+    name: "Hidrocauterización",
     category: "Tratamientos capilares",
     description:
-      "Nutrición puntual con ampollas de lino, baño de crema de argán y máscara de caviar para aportar hidratación profunda y brillo inmediato.",
+      "Rescate profundo para cabellos castigados por tintas, decoloración o calor. Sella la fibra, controla el frizz y devuelve disciplina, fuerza y brillo.",
   },
   {
-    id: "manicura-semipermanente",
-    name: "Manicura y esmaltado semipermanente",
+    id: "tratamientos-expres",
+    name: "Tratamientos exprés: ampollas, argán y caviar",
+    category: "Tratamientos capilares",
+    description:
+      "Shots de nutrición para sumar a tu lavado o coloración: ampollas concentradas, baño de crema de argán o máscara de caviar para hidratación y brillo inmediato.",
+  },
+  {
+    id: "manicura",
+    name: "Manicura completa",
     category: "Uñas y podología",
     description:
-      "Cuidado completo de uñas y cutículas en manos y pies, cambio de esmalte clásico o esmaltado semipermanente de larga duración.",
+      "Cuidado completo de uñas y cutículas, limado, hidratación y esmaltado común en manos. También disponible con esmaltado semipermanente de larga duración.",
+  },
+  {
+    id: "esmaltado-semipermanente",
+    name: "Esmaltado semipermanente",
+    category: "Uñas y podología",
+    description:
+      "Color intenso y brillante en manos y pies con curado UV/LED, de 2 a 3 semanas de duración. Se puede combinar con manicura o con podología.",
   },
   {
     id: "podologia",
@@ -166,11 +201,18 @@ export const DETAILED_SERVICES: ServiceDetailItem[] = [
       "Atención podológica integral realizada por profesional avalado por el Ministerio de Salud Pública, además de estética de pie y corte de uñas.",
   },
   {
-    id: "cejas-pestanas",
-    name: "Cejas en henna y pestañas en ramilletes",
+    id: "cejas-henna",
+    name: "Perfilado y diseño de cejas en henna",
     category: "Cejas y pestañas",
     description:
-      "Definición y sombreado natural de cejas con henna y colocación de pestañas en ramilletes para enmarcar la mirada, disponibles por separado o en combo.",
+      "Diseño personalizado y sombreado con henna para rellenar, definir y enmarcar la mirada. El resultado dura hasta 2-3 semanas en la piel y hasta 6 semanas en el vello.",
+  },
+  {
+    id: "pestanas-ramilletes",
+    name: "Implante de pestañas en ramilletes",
+    category: "Cejas y pestañas",
+    description:
+      "Aplicación de grupos de 4 o 5 extensiones a lo largo de la línea de las pestañas naturales para lograr una mirada densa y definida en menos tiempo.",
   },
   {
     id: "limpieza-facial",

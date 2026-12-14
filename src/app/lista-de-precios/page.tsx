@@ -5,7 +5,7 @@ import { SITE } from "@/data/site";
 export const metadata: Metadata = {
   title: "Lista de precios",
   description:
-    "Consultá todos los precios en pesos uruguayos de Maira Estilista en Buceo, Montevideo: corte, color en raíces, balayage, claritos, brushing, manicura, semipermanente, podología, depilación, tratamientos capilares, faciales y corporales.",
+    "Consultá todos los precios en pesos uruguayos de Maira Estilista en Buceo, Montevideo: corte, color en raíces, balayage, claritos, mechas, brushing, peinados, maquillaje, manicura, semipermanente, podología, depilación, tratamientos capilares, faciales y corporales.",
   alternates: {
     canonical: "/lista-de-precios/",
   },

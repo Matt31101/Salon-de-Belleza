@@ -1,7 +1,11 @@
 "use client";
 
 import { useSyncExternalStore, type ReactNode } from "react";
-import { ReactLenis } from "lenis/react";
+import { ReactLenis, useLenis } from "lenis/react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 function subscribeReducedMotion(callback: () => void) {
   if (typeof window === "undefined") return () => {};
@@ -13,6 +17,13 @@ function subscribeReducedMotion(callback: () => void) {
 function getReducedMotionSnapshot() {
   if (typeof window === "undefined") return false;
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function ScrollTriggerSync() {
+  useLenis(() => {
+    ScrollTrigger.update();
+  });
+  return null;
 }
 
 export function LenisProvider({ children }: { children: ReactNode }) {
@@ -30,10 +41,14 @@ export function LenisProvider({ children }: { children: ReactNode }) {
     <ReactLenis
       root
       options={{
-        lerp: 0.1,
+        lerp: 0.085,
+        wheelMultiplier: 0.9,
+        touchMultiplier: 1.4,
         smoothWheel: true,
+        anchors: true,
       }}
     >
+      <ScrollTriggerSync />
       {children}
     </ReactLenis>
   );

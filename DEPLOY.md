@@ -87,4 +87,29 @@ Redirect 301 /agenda /#agenda
 1. Abrir `https://www.mairaestilista.com/sitemap.xml` y `https://www.mairaestilista.com/robots.txt`.
 2. Enviar `sitemap.xml` en Google Search Console.
 3. Correr PageSpeed Insights / Lighthouse en móvil y confirmar puntaje `90+`.
-4. Confirmar el precio de `Esmaltado semipermanente manos` ($450 marcado para confirmar) en `src/data/prices.ts` y reemplazar los marcadores de fotos en `public/images/`.
+4. Probar el flujo completo: WhatsApp, calendario de turnos, mapa, redes sociales y navegación mobile.
+5. Confirmar antes de publicar:
+   - precios y servicios vigentes en `src/data/prices.ts` y `src/data/services.ts`;
+   - horarios y feriados en `src/data/agenda.ts`;
+   - número de WhatsApp, teléfono y dirección en `src/data/site.ts`;
+   - reemplazar las fotos de apoyo por fotos reales del salón si se desea;
+   - que la agenda por `localStorage` sea suficiente o conectar un backend de reservas.
+
+## 4. Preview de producción
+
+```bash
+npm run build
+npm run preview
+```
+
+Abrir `http://localhost:4173`. El script sirve `out/` sin overlay de desarrollo, ideal para mostrar el sitio en una presentación.
+
+Para GitHub Pages:
+
+```bash
+npm run build:pages
+npm run preview
+```
+
+El preview responde también bajo `/Salon-de-Belleza/`.
+

@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import BlurText from "@/components/react-bits/BlurText/BlurText";
 import {
   MONDAY_TO_WEDNESDAY_OFFERS,
   PRICE_CATEGORIES,
   PRICE_ITEMS,
 } from "@/data/prices";
-import { buildWhatsAppUrl } from "@/data/site";
+import { buildWhatsAppUrl, SITE } from "@/data/site";
 
 function normalizeText(value: string): string {
   return value
@@ -45,20 +46,50 @@ export function PriceListExplorer() {
   }, [filteredItems]);
 
   return (
-    <div className="pb-20 pt-28 sm:pb-24 sm:pt-36">
-      <div className="mx-auto max-w-6xl px-5">
+    <div className="relative overflow-hidden pb-20 pt-28 sm:pb-24 sm:pt-36">
+      <div className="relative mx-auto max-w-6xl px-5">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl space-y-3">
-            <p className="text-sm font-medium text-terracotta">Lista de precios</p>
-            <h1 className="font-display text-[clamp(2.1rem,5vw,3.5rem)] font-normal leading-[1.08] tracking-tight text-ink">
-              Valores en pesos uruguayos
-            </h1>
+            <p className="flex items-center gap-2.5 text-sm font-medium text-pine">
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-pine" />
+              Lista de precios
+            </p>
+            <h1 className="sr-only">Valores en pesos uruguayos</h1>
+            <div
+              aria-hidden="true"
+              className="font-display text-[clamp(2.1rem,5vw,3.5rem)] font-normal leading-[1.08] tracking-tight text-ink"
+            >
+              <BlurText
+                text="Valores en pesos uruguayos"
+                trigger="load"
+                animateBy="words"
+                direction="bottom"
+                delay={60}
+                stepDuration={0.3}
+                blur={7}
+                distance={20}
+                className="font-display"
+              />
+            </div>
             <p className="text-base leading-relaxed text-muted sm:text-lg">
               Buscá el servicio que necesitás o filtrá por categoría. Todos los turnos se coordinan con agenda previa.
             </p>
+            <a
+              href={SITE.mapExternalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted transition-colors hover:text-terracotta"
+            >
+              <span aria-hidden="true" className="tracking-[0.12em] text-terracotta">
+                ★★★★★
+              </span>
+              <span className="font-medium text-ink">4.9 en Google</span>
+              <span aria-hidden="true">·</span>
+              <span>15 años creando belleza en Buceo</span>
+            </a>
           </div>
 
-          <Link
+          <Link prefetch={false}
             href="/#agenda"
             className="inline-flex min-h-[48px] items-center justify-center self-start rounded-full bg-terracotta px-6 text-sm font-medium text-white transition-colors hover:bg-terracotta-hover"
           >
@@ -69,7 +100,7 @@ export function PriceListExplorer() {
         {/* Ofertas lunes a miércoles */}
         <section
           aria-labelledby="offers-heading"
-          className="mt-10 rounded-3xl border border-line bg-sand/55 p-5 sm:p-7"
+          className="mt-10 rounded-3xl border border-line bg-cream/85 p-5 sm:p-7"
         >
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 id="offers-heading" className="font-display text-2xl font-medium text-ink">
@@ -89,7 +120,7 @@ export function PriceListExplorer() {
                   <p className="mt-1 text-xs text-muted">{offer.description}</p>
                 </div>
                 <div className="mt-4 flex items-center justify-between gap-3 border-t border-line pt-3">
-                  <span className="font-display text-xl font-medium tabular-nums text-ink">
+                  <span className="font-display text-xl font-medium tabular-nums text-pine">
                     {offer.priceLabel}
                   </span>
                   <a
@@ -168,7 +199,7 @@ export function PriceListExplorer() {
         {/* Resultados */}
         <div className="mt-10 space-y-10" aria-live="polite">
           {groupedByCategory.length === 0 ? (
-            <div className="rounded-3xl border border-line bg-sand/35 p-8 text-center">
+            <div className="rounded-3xl border border-line bg-cream/80 p-8 text-center">
               <p className="font-display text-xl text-ink">
                 No encontramos servicios que coincidan con &ldquo;{query}&rdquo;.
               </p>

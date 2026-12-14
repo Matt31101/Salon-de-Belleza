@@ -5,7 +5,7 @@ import { SITE } from "@/data/site";
 export const metadata: Metadata = {
   title: "Nuestros servicios",
   description:
-    "Conocé todos los servicios de Maira Estilista en Buceo, Montevideo: corte, coloración, balayage, botox capilar, manicura, podología avalada por M.S.P., cejas, pestañas, faciales, corporales y depilación.",
+    "Conocé todos los servicios de Maira Estilista en Buceo, Montevideo: corte, coloración, balayage, botox capilar, peinados, maquillaje, manicura, podología avalada por M.S.P., cejas, pestañas, faciales, corporales y depilación.",
   alternates: {
     canonical: "/nuestros-servicios/",
   },
