@@ -24,6 +24,8 @@ const inter = Inter({
   display: "swap",
 });
 
+const ogImageUrl = `${SITE.domain.replace(/\/$/, "")}/images/gallery-color.jpg`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
   title: {
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
       "Vení a crear tu estilo con nosotros. Consultá servicios, precios en pesos uruguayos y agendá tu turno en línea o por WhatsApp.",
     images: [
       {
-        url: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/gallery-color.jpg`,
+        url: ogImageUrl,
         width: 1200,
         height: 800,
         alt: "Corte de precisión en Maira Estilista, Buceo, Montevideo",
@@ -57,7 +59,7 @@ export const metadata: Metadata = {
     title: `${SITE.name} — ${SITE.subtitle}`,
     description:
       "Belleza integral en Buceo, Montevideo. Peluquería, color, uñas, podología, faciales y depilación.",
-    images: [`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/images/gallery-color.jpg`],
+    images: [ogImageUrl],
   },
 };
 
