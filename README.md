@@ -1,5 +1,7 @@
 # Maira Estilista — Estética Integral Unisex
 
+**Demo online:** [matt31101.github.io/Salon-de-Belleza](https://matt31101.github.io/Salon-de-Belleza/)
+
 Sitio web de presentación para **Maira Estilista**, salón de estética integral unisex en Andrés Aguiar 1722 bis, Buceo, Montevideo.
 
 Construido con **Next.js 16 (App Router), TypeScript, Tailwind CSS 4, Lenis, GSAP y componentes de React Bits**.
