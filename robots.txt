@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://matt31101.github.io/Salon-de-Belleza/sitemap.xml
